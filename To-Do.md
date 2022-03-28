@@ -6,5 +6,5 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 💡 add possibility to get time information on `JobProgress` current process/stage/item runtime?
 
 🔧 = task    
-🐞 = bug
+🐞 = bug<br>
 💡 = idea
