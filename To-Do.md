@@ -5,7 +5,9 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 🐞 Gist API user filtering: https://jira.dhis2.org/browse/DHIS2-12972
 - [ ] 🔧 fill in gaps in job parameters documentation
 - [ ] 💡 add possibility to get time information on `JobProgress` current process/stage/item runtime?
+- [ ] ⚡ start using json-tree in e2e
 
 🔧 = task    
 🐞 = bug<br>
-💡 = idea
+💡 = idea<br>
+⚡ = test related
