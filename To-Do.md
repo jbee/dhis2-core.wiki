@@ -1,6 +1,7 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
 - [ ] 🔧 log `JobProgress`
+- [ ] 🔧 add parameter to `startingStage` to configure per stage if process should continue when items or stage fails
 - [ ] 🐞 Gist API user filtering: https://jira.dhis2.org/browse/DHIS2-12972
 - [ ] 🔧 fill in gaps in job parameters documentation
 - [ ] 💡 add possibility to get time information on `JobProgress` current process/stage/item runtime?
