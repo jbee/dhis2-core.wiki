@@ -9,6 +9,8 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 🔧 IDE extract method 
 - [ ] 🔧 IDE SQL logging
 
+----
+
 * 🌱 = task / new feature  
 * 🎨 = design
 * 🐞 = bug
