@@ -14,6 +14,6 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * 🌱 = task / new feature  
 * 🎨 = design
 * 🐞 = bug
-*💡 = idea
+* 💡 = idea
 * ⚡ = test related
 * 🔧 = development setup related
