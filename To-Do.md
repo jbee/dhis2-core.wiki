@@ -7,12 +7,14 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 💡 add possibility to get time information on `JobProgress` current process/stage/item runtime?
 - [ ] 🌱 start using json-tree in e2e
 - [ ] 💡 Gist API: in filters expand `IdentifiableObject` property names without `.id` to name including `.id`
+- [ ] 🧹 introduce an interface for use of `SyncUtils` to allow make the processing unit testable, add such tests
 - [ ] 🔧 IDE extract method 
 - [ ] 🔧 IDE SQL logging
 
 ----
 
-* 🌱 = task / new feature  
+* 🌱 = task / new feature
+* 🧹 = housekeeping
 * 🎨 = design
 * 🐞 = bug
 * 💡 = idea
