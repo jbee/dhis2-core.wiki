@@ -9,7 +9,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 💡 Gist API: in filters expand `IdentifiableObject` property names without `.id` to name including `.id`
 - [ ] 🧹 introduce an interface for use of `SyncUtils` to allow make the processing unit testable, add such tests
 - [ ] 🔧 IDE extract method 
-- [ ] 🔧 IDE SQL logging
+- [x] 🔧 IDE SQL logging
 
 ----
 
