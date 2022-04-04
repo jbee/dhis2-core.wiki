@@ -1,5 +1,7 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+- [ ] 🌱 stop `JobProgress` forward to `Notifier` for items (`master`, `2.38`, `2.38.0`)
+- [ ] 🌱 replace (instead of append) forwarded Notifier "items" level messages from `JobProgress`
 - [ ] 🌱 log `JobProgress`
 - [ ] 🌱 add parameter to `startingStage` to configure per stage if process should continue when items or stage fails
 - [x] 🐞 Gist API user filtering: https://jira.dhis2.org/browse/DHIS2-12972
