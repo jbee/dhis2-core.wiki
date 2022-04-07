@@ -11,12 +11,6 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 🔧 IDE extract method 
 - [ ] 🌱 translations for data integrity checks
 
-- [x] 🐞 relax assert for test https://github.com/dhis2/dhis2-core/blob/master/dhis-2/dhis-support/dhis-support-system/src/test/java/org/hisp/dhis/system/notification/NotifierTest.java#L213 (more issues - needs backport to 2.38)
-- [x] 🌱 replace (instead of append) forwarded Notifier "items" level messages from `JobProgress`
-- [x] 🐞 stop `JobProgress` forward to `Notifier` for items (`master`, `2.38`, `2.38.0`)
-- [x] 🐞 Gist API user filtering: https://jira.dhis2.org/browse/DHIS2-12972
-- [x] 🔧 IDE SQL logging
-
 ----
 
 * 🌱 = task / new feature
@@ -26,3 +20,11 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * 💡 = idea
 * ⚡ = test related
 * 🔧 = development setup related
+
+# Done
+- [x] 🐞 relax assert for test https://github.com/dhis2/dhis2-core/blob/master/dhis-2/dhis-support/dhis-support-system/src/test/java/org/hisp/dhis/system/notification/NotifierTest.java#L213 (more issues - needs backport to 2.38)
+- [x] 🌱 replace (instead of append) forwarded Notifier "items" level messages from `JobProgress`
+- [x] 🐞 stop `JobProgress` forward to `Notifier` for items (`master`, `2.38`, `2.38.0`)
+- [x] 🐞 Gist API user filtering: https://jira.dhis2.org/browse/DHIS2-12972
+- [x] 🔧 IDE SQL logging
+
