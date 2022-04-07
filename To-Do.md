@@ -1,5 +1,6 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+- [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
 - [ ] 🐞 sync jobs message resolver needs to handle web message envelope (2.38.0+)
 - [ ] 🌱 log `JobProgress`
 - [ ] 🌱 add parameter to `startingStage` to configure per stage if process should continue when items or stage fails
@@ -18,6 +19,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * 🎨 = design
 * 🐞 = bug
 * 💡 = idea
+* 🔍 = investigate
 * ⚡ = test related
 * 🔧 = development setup related
 
