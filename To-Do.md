@@ -1,10 +1,7 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
-- [ ] 🐞 only run `Notifier` clean once in `NotifierJobProgress`
 - [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
 - [ ] 🐞 sync jobs message resolver needs to handle web message envelope (2.38.0+)
-- [ ] 🌱 log `JobProgress`
-- [ ] 🌱 add parameter to `startingStage` to configure per stage if process should continue when items or stage fails
 - [ ] 🌱 fill in gaps in job parameters documentation
 - [ ] 💡 add possibility to get time information on `JobProgress` current process/stage/item runtime?
 - [ ] 🌱 start using json-tree in e2e
@@ -26,6 +23,9 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * 🔧 = development setup related
 
 # Done
+- [x] 🌱 add parameter to `startingStage` to configure per stage if process should continue when items or stage fails
+- [x] 🌱 log `JobProgress`
+- [x] 🐞 only run `Notifier` clean once in `NotifierJobProgress`
 - [x] 🐞 relax assert for test https://github.com/dhis2/dhis2-core/blob/master/dhis-2/dhis-support/dhis-support-system/src/test/java/org/hisp/dhis/system/notification/NotifierTest.java#L213 (more issues - needs backport to 2.38)
 - [x] 🌱 replace (instead of append) forwarded Notifier "items" level messages from `JobProgress`
 - [x] 🐞 stop `JobProgress` forward to `Notifier` for items (`master`, `2.38`, `2.38.0`)
