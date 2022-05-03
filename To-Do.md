@@ -12,6 +12,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 🧹 introduce an interface for use of `SyncUtils` to allow make the processing unit testable, add such tests
 - [ ] 🔧 IDE extract method 
 - [ ] 🌱 translations for data integrity checks
+- [ ] 🌱 wording change, see comment in https://github.com/dhis2/dhis2-core/pull/10613
 
 ----
 
