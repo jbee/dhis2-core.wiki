@@ -1,5 +1,6 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+- [ ] 🐞 `JsonList` an co may throw exception for `stream()` and similar if the collection property does not exist - is this consistent or should that be empty?
 - [ ] 🧹 clean `HibernateIdentifiableObjectStore#getByCode` and similar so that those without `User` can call those with user using the "current" user
 - [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
 - [ ] 🐞 sync jobs message resolver needs to handle web message envelope (2.38.0+)
