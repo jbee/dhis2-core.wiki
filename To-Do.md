@@ -7,11 +7,9 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 🐞 sync jobs message resolver needs to handle web message envelope (2.38.0+)
 - [ ] 🌱 fill in gaps in job parameters documentation
 - [ ] 💡 add possibility to get time information on `JobProgress` current process/stage/item runtime?
-- [ ] 🌱 start using json-tree in e2e
 - [ ] 💡 Gist API: in filters expand `IdentifiableObject` property names without `.id` to name including `.id`
 - [ ] 🧹 introduce an interface for use of `SyncUtils` to allow make the processing unit testable, add such tests
 - [ ] 🔧 IDE extract method 
-- [ ] 🌱 translations for data integrity checks
 - [ ] 🌱 wording change, see comment in https://github.com/dhis2/dhis2-core/pull/10613
 
 ----
@@ -26,6 +24,8 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * 🔧 = development setup related
 
 # Done
+- [x] 🌱 start using json-tree in e2e
+- [x] 🌱 translations for data integrity checks
 - [x] 🧹 clean `HibernateIdentifiableObjectStore#getByCode` and similar so that those without `User` can call those with user using the "current" user
 - [x] 🌱 add parameter to `startingStage` to configure per stage if process should continue when items or stage fails
 - [x] 🌱 log `JobProgress`
