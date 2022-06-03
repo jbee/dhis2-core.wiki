@@ -1,8 +1,9 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
-- [ ] 💡 Replace `new JsonDocument(...)` with new method `JsonNode.of` ?
-- [ ] 💡 Can `JsonNode` have a `get(String path)`? Leafs know there is nothing, non-leafts have the node map and can compute the relative path based on their own path and the search path
-- [ ] 🐞 `JsonList` an co may throw exception for `stream()` and similar if the collection property does not exist - is this consistent or should that be empty?
+- [ ] 🔧 json-tree: Cache complex data structures when accessed?
+- [ ] 💡 json-tree: Replace `new JsonDocument(...)` with new method `JsonNode.of` ?
+- [ ] 💡 json-tree: Can `JsonNode` have a `get(String path)`? Leafs know there is nothing, non-leafts have the node map and can compute the relative path based on their own path and the search path
+- [ ] 🐞 json-tree: `JsonList` an co may throw exception for `stream()` and similar if the collection property does not exist - is this consistent or should that be empty?
 - [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
 - [ ] 🐞 sync jobs message resolver needs to handle web message envelope (2.38.0+)
 - [ ] 🌱 fill in gaps in job parameters documentation
