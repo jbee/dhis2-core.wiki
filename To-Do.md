@@ -1,5 +1,7 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+- [ ] json-tree: set end index for elements and members when parsing all of them anyhow
+- [ ] json-tree: support accessing invididual elements or members without parsing all in that parent
 - [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
 - [ ] 🐞 sync jobs message resolver needs to handle web message envelope (2.38.0+)
 - [ ] 🌱 fill in gaps in job parameters documentation
