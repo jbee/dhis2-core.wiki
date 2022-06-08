@@ -1,8 +1,7 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
-- [ ] reattempt https://github.com/dhis2/dhis2-core/pull/9574
-- [ ] json-tree: set end index for elements and members when parsing all of them anyhow
-- [ ] json-tree: support accessing invididual elements or members without parsing all in that parent
+- [ ] 🌱 reattempt https://github.com/dhis2/dhis2-core/pull/9574
+- [ ] 🌱 json-tree: support accessing invididual elements or members without parsing all in that parent
 - [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
 - [ ] 🐞 sync jobs message resolver needs to handle web message envelope (2.38.0+)
 - [ ] 🌱 fill in gaps in job parameters documentation
@@ -24,6 +23,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * 🔧 = development setup related
 
 # Done
+- [ ] 🔧 ~~json-tree: set end index for elements and members when parsing all of them anyhow~~ (already works like that)
 - [x] 🔧 json-tree: Cache complex data structures when accessed?
 relative path based on their own path and the search path
 - [x] 🐞 json-tree: `JsonList` an co may throw exception for `stream()` and similar if the collection property does not exist - is this consistent or should that be empty?
