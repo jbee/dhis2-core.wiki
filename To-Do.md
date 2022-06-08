@@ -1,5 +1,6 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+- [ ] reattempt https://github.com/dhis2/dhis2-core/pull/9574
 - [ ] json-tree: set end index for elements and members when parsing all of them anyhow
 - [ ] json-tree: support accessing invididual elements or members without parsing all in that parent
 - [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
