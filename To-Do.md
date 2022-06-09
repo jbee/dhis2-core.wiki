@@ -7,7 +7,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 💡 add possibility to get time information on `JobProgress` current process/stage/item runtime?
 - [ ] 💡 Gist API: in filters expand `IdentifiableObject` property names without `.id` to name including `.id`
 - [ ] 🧹 introduce an interface for use of `SyncUtils` to allow make the processing unit testable, add such tests
-- [ ] 🔧 IDE extract method 
+
 
 
 ----
@@ -22,6 +22,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * 🔧 = development setup related
 
 # Done
+- [x] 🔧 IDE extract method 
 - [x] 🌱 json-tree: support accessing invididual elements or members without parsing all in that parent
 - [x] 🌱 wording change, see comment in https://github.com/dhis2/dhis2-core/pull/10613
 - [ ] 🔧 ~~json-tree: set end index for elements and members when parsing all of them anyhow~~ (already works like that)
