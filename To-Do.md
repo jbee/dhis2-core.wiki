@@ -9,7 +9,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 - [ ] 💡 Gist API: in filters expand `IdentifiableObject` property names without `.id` to name including `.id`
 - [ ] 🧹 introduce an interface for use of `SyncUtils` to allow make the processing unit testable, add such tests
 - [ ] 🔧 IDE extract method 
-- [ ] 🌱 wording change, see comment in https://github.com/dhis2/dhis2-core/pull/10613
+
 
 ----
 
@@ -23,6 +23,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * 🔧 = development setup related
 
 # Done
+- [x] 🌱 wording change, see comment in https://github.com/dhis2/dhis2-core/pull/10613
 - [ ] 🔧 ~~json-tree: set end index for elements and members when parsing all of them anyhow~~ (already works like that)
 - [x] 🔧 json-tree: Cache complex data structures when accessed?
 relative path based on their own path and the search path
