@@ -1,5 +1,6 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+- [ ] 🧹 introduce an interface for wrappers of `IdSchemes` that have forwarding setters
 - [ ] 🧹 use lombok in `ImportOptions` (dxf2)
 - [ ] 🌱 reattempt https://github.com/dhis2/dhis2-core/pull/9574
 - [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
