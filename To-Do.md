@@ -1,6 +1,6 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
-- [ ] 🧹 use lombok in `ImportOptions` (dxf2)
+
 - [ ] 🌱 reattempt https://github.com/dhis2/dhis2-core/pull/9574
 - [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
 - [ ] 🐞 sync jobs message resolver needs to handle web message envelope (2.38.0+)
@@ -23,6 +23,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * 🔧 = development setup related
 
 # Done
+- [x] 🧹 use lombok in `ImportOptions` (dxf2)
 - [x] 🔧 IDE extract method 
 - [x] 🌱 json-tree: support accessing invididual elements or members without parsing all in that parent
 - [x] 🌱 wording change, see comment in https://github.com/dhis2/dhis2-core/pull/10613
