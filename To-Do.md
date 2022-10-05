@@ -1,7 +1,8 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+- [ ] 🌱 metadata API: allow attribute IDs be used nested
 - [ ] 💡 Gist API: allow search by display name - either by creating special SQL or by adding a general post-DB filter phase
-- [ ] 🌱 reattempt https://github.com/dhis2/dhis2-core/pull/9574
+- [ ] 🌱 reattempt JSON stream reader? https://github.com/dhis2/dhis2-core/pull/9574
 - [ ] 🔍 can SQL used by `org.hisp.dhis.reservedvalue.ReservedValueService#removeUsedOrExpiredReservations` be improved?
 - [ ] 🐞 sync jobs message resolver needs to handle web message envelope (2.38.0+)
 - [ ] 🌱 fill in gaps in job parameters documentation
