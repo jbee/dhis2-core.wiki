@@ -1,5 +1,7 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+- [ ] 🌱 presentation about generics, reflection and type erasure
+- [ ] 🌱 presentation about java module system
 - [ ] 🌱 add note to release notes of 2.40 that indicator groups now have a `groupSets` instead of `indicatorGroupSet` https://github.com/dhis2/dhis2-core/pull/12071
 - [ ] 🌱 metadata API: allow attribute IDs be used nested
 - [ ] 💡 Gist API: allow search by display name - either by creating special SQL or by adding a general post-DB filter phase
