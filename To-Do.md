@@ -1,5 +1,6 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+- [ ] 💡 Gist API: create object by array index, for example here id and name of the options would be merged into an object (should be opt-in via parameter flag) https://play.dhis2.org/dev/api/optionSets/gist?fields=id,name,options[id,name]
 - [ ] 🌱 presentation about generics, reflection and type erasure
 - [ ] 🌱 presentation about java module system
 - [ ] 🌱 add note to release notes of 2.40 that indicator groups now have a `groupSets` instead of `indicatorGroupSet` https://github.com/dhis2/dhis2-core/pull/12071
