@@ -1,9 +1,9 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
-### In Review
+## In Review
 - [ ] https://dhis2.atlassian.net/browse/DHIS2-8967
 
-### Backports
+## Backports
 - [ ] https://github.com/dhis2/dhis2-core/pull/13627
 - [ ] https://github.com/dhis2/dhis2-core/pull/13605
 
