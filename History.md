@@ -10,6 +10,7 @@
 * 🔧 = development setup related
 
 ## Reviews
+- [x] https://dhis2.atlassian.net/browse/DHIS2-8967
 
 ## Backports
 
