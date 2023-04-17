@@ -1,3 +1,5 @@
+[[To Do]]s that are done get moved to this page.
+
 * 🌱 = task / new feature
 * 🧹 = housekeeping
 * 🎨 = design
