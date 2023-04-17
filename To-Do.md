@@ -1,5 +1,14 @@
 This is just meant to track my personal TODOs related to the DHIS2 project.
 
+### In Review
+- [ ] https://dhis2.atlassian.net/browse/DHIS2-8967
+
+### Backports
+- [ ] https://github.com/dhis2/dhis2-core/pull/13627
+- [ ] https://github.com/dhis2/dhis2-core/pull/13605
+
+## Ideas
+
 - [ ] 🐞 `JsonValue`: `isArray()` on `[[]]` throws exception when node does not exist?
 - [ ] 🌱 Gist API: make `empty` and `!empty` filters on `attributeValues` work
 - [ ] 💡 Gist API: create object by array index, for example here id and name of the options would be merged into an object (should be opt-in via parameter flag) https://play.dhis2.org/dev/api/optionSets/gist?fields=id,name,options[id,name]
