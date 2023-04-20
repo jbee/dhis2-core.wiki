@@ -13,6 +13,7 @@
 - [x] https://dhis2.atlassian.net/browse/DHIS2-8967
 
 ## Backports
+- [x] https://github.com/dhis2/dhis2-core/pull/13627
 
 ## Ideas
 
