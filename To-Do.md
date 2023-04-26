@@ -9,6 +9,8 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 * ⚡ = test related
 * 🔧 = development setup related
 
+## Investigate
+- [ ] 🐞 https://dhis2.atlassian.net/browse/DHIS2-14838 (see https://github.com/dhis2/dhis2-core/pull/12568)
 
 ## In Review
 
