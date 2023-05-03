@@ -11,6 +11,7 @@ This is just meant to track my personal TODOs related to the DHIS2 project.
 
 ## Investigate
 - [ ] 🐞 https://dhis2.atlassian.net/browse/DHIS2-14838 (see https://github.com/dhis2/dhis2-core/pull/12568)
+- [ ] 🐞 https://github.com/dhis2/dhis2-core/blob/master/dhis-2/dhis-services/dhis-service-core/src/main/java/org/hisp/dhis/jsonpatch/JsonPatchManager.java#L92
 
 ## In Review
 
